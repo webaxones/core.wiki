@@ -2,7 +2,7 @@
 
 - [Home](Home)
 
-- [Create the plugin(s)](Plugin(s)]
+- [Create the plugin(s)](Plugin(s))
 
 **Entities**
 - [Custom Post Type](Custom-Post-Type)
