@@ -58,3 +58,8 @@ Entities::process( $declarations );
   
 PostType entity has a genre parameter in the labels. The value is "masculine" by default.  
 All the labels can be translated from the 7 values presented in `labels` above.
+
+## Settings
+  
+All arguments accepted by the [register_post_type](https://developer.wordpress.org/reference/functions/register_post_type/#parameters) function can be added in `settings`.
+  
