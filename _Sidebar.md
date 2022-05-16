@@ -1,4 +1,4 @@
-**LIBRARY**
+**Documentation**
 
 - [Home](Home)
 
