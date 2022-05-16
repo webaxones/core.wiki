@@ -1,4 +1,4 @@
-**webaxones/core library**
+**Library**
 
 - [Home](Home)
 
