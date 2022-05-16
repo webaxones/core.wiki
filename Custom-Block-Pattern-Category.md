@@ -1,4 +1,4 @@
-# Custom Post Type
+# Custom Block Pattern Category
 
 
 Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
@@ -23,30 +23,16 @@ use Webaxones\Core\Entities\Entities;
 Webaxones\Core\Library::init( 'webaxones-content' );
 
 /**
- * Custom Post Type: Project
+ * Add custom block category: Custom category
  */
 $declarations[] = [
-	'entity'   => 'Webaxones\Core\Classification\PostType',
+	'entity'   => 'Webaxones\Core\Editor\Categories\BlockCategory',
 	'labels'   => [
-		'gender'            => 'm',
-		'name'              => _x( 'Projects', 'Capitalized Plural Name', 'webaxones-content' ),
-		'singular_name'     => _x( 'Project', 'Capitalized Singular Name', 'webaxones-content' ),
-		'parent_item_colon' => __( 'Parent project: ', 'webaxones-content' ),
-		'all_items'         => __( 'All projects', 'webaxones-content' ),
-		'new_item'          => __( 'New project', 'webaxones-content' ),
-		'the_singular'      => __( 'The project', 'webaxones-content' ),
-		'the_plural'        => __( 'The projects', 'webaxones-content' ),
+		'title' => _x( 'Custom category', 'Custom block category name', 'webaxones-content' ),
 	],
 	'settings' => [
-		'slug'          => 'project',
-		'taxonomies'    => [],
-		'supports'      => [ 'title', 'thumbnail', 'editor', /*'excerpt', 'author', 'comments', 'revisions', 'page-attributes', 'post-formats', 'custom-fields', 'trackbacks'*/ ],
-		'menu_icon'     => 'dashicons-portfolio',
-		'menu_position' => 7,
-		'hierarchical'  => false,
-		'public'        => true,
-		'show_in_rest'  => true,
-		'has_archive'   => true,
+		'slug' => 'webaxones_custom_category',
+		'icon' => 'dashicons-admin-generic', /* Slug of a WordPress Dashicon or custom SVG */
 	],
 ];
 
