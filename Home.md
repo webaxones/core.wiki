@@ -1,6 +1,6 @@
 # Webaxones Core
 
-Library for creating:
+Library allowing to easily create with an array:
 
 - Custom Post Type
 - Custom Taxonomy
@@ -20,5 +20,14 @@ Library for creating:
 - Custom Block Category
 - Custom Block Pattern Category (add, remove)
 
-
+The array is an associative array with 3 main keys: entity, labels, and settings:
+```PHP
+[
+	'entity'   => 'Webaxones\Core\Classification\PostType',
+	'labels'   => [
+	],
+	'settings' => [
+	],
+];
+```
 
