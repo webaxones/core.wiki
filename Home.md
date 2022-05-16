@@ -35,4 +35,10 @@ The entity key defines the entity to create by passing the class name.
 The labels key passes all of the entity's labels requiring internationalization.
 The settings key passes all the parameters the entity needs to be processed.
 
+## List of entity classes
+
+| Entity  | Class |
+| ------------- | ------------- |
+| Custom Post Type  | Webaxones\Core\Classification\PostType  |
+| Custom Taxonomy  | Webaxones\Core\Classification\Taxonomy  |
 
