@@ -3,4 +3,4 @@
 - [Home](Home)
 
 **Entities**
-- [Custom Post Type](Que-fait-SPTE)
+- [Custom Post Type](Custom-Post-Type)
