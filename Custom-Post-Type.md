@@ -6,7 +6,7 @@ Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
 ```php
 <?php
 /**
- * Plugin Name:       Example Custom Content
+ * Plugin Name:       Example Custom Post Type
  * Author:            My Name
  * Text Domain:       wax-custom-content
  * Domain Path:       /languages
