@@ -2,6 +2,8 @@
 
 - [Home](Home)
 
+- [Create the plugin(s)](Plugin(s)]
+
 **Entities**
 - [Custom Post Type](Custom-Post-Type)
 - [Custom Taxonomy](Custom-Taxonomy)
