@@ -41,4 +41,10 @@ The settings key passes all the parameters the entity needs to be processed.
 | ------------- | ------------- |
 | Custom Post Type  | Webaxones\Core\Classification\PostType  |
 | Custom Taxonomy  | Webaxones\Core\Classification\Taxonomy  |
+| ACF Option Page  | Webaxones\Core\Option\AcfOptionsPage  |
+| Native Option Page  | Webaxones\Core\Option\OptionsPage  |
+| Group of settings  | Webaxones\Core\Option\SettingGroup  |
+| Custom Role  | Webaxones\Core\Role\Role  |
+| Custom Block Category  | Webaxones\Core\Editor\Categories\BlockCategory  |
+| Custom Block Pattern Category  | Webaxones\Core\Editor\Categories\BlockPatternCategory  |
 
