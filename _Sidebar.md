@@ -5,3 +5,10 @@
 **Entities**
 - [Custom Post Type](Custom-Post-Type)
 - [Custom Taxonomy](Custom-Taxonomy)
+- [ACF Option Page](ACF-Option-Page)
+- [Native Option Page](Native-Option-Page)
+- [Group of Settings](Group-of-Settings)
+- [Custom Role](Custom-Role)
+- [Custom Block Category](Custom-Block-Category)
+- [Custom Block Pattern Category](Custom-Block-Pattern-Category)
+
