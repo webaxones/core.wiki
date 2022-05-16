@@ -53,3 +53,8 @@ $declarations[] = [
 Entities::process( $declarations );
 
 ```
+
+## Labels
+  
+PostType entity has a genre parameter in the labels. The value is "masculine" by default.  
+All the labels can be translated from the 7 values presented in `labels` above.
