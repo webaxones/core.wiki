@@ -30,4 +30,9 @@ The array is an associative array with 3 main keys: entity, labels, and settings
 	],
 ];
 ```
+The entity key defines the entity to create by passing the class name.
+(Classes are listed in the table below)
+The labels key passes all of the entity's labels requiring internationalization.
+The settings key passes all the parameters the entity needs to be processed.
+
 
