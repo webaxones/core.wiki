@@ -47,4 +47,31 @@ composer require webaxones/core
 
 # Create the plugin
 
-Choose the entity to be created and refer to the menu in the sidebar
+Choose the entity to be created, refer to the menu in the Wiki sidebar and add desired content declarations to the main file of the plugin.
+  
+In summary the plugin must contain:
+  
+## 3 lines to load the autoload if the library is in the plugin, otherwise these 3 lines should not be added:
+  
+```php
+if ( is_readable( __DIR__ . '/vendor/autoload.php' ) ) {
+	require __DIR__ . '/vendor/autoload.php';
+}
+```
+  
+## An initialization statement
+  
+```php
+use Webaxones\Core\Entities\Entities;
+
+Webaxones\Core\Library::init( 'webaxones-content' );
+
+```
+
+## The declaration array(s)
+  
+## The start of the process
+  
+```php
+Entities::process( $declarations );
+```
