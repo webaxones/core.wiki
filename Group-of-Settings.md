@@ -1,4 +1,4 @@
-# Custom Post Type
+# Groups of Settings
 
 
 Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
@@ -23,30 +23,125 @@ use Webaxones\Core\Entities\Entities;
 Webaxones\Core\Library::init( 'webaxones-content' );
 
 /**
- * Custom Post Type: Project
+ * Custom "Legal informations" settings group for company option page
  */
 $declarations[] = [
-	'entity'   => 'Webaxones\Core\Classification\PostType',
+	'entity'   => 'Webaxones\Core\Option\SettingGroup',
 	'labels'   => [
-		'gender'            => 'm',
-		'name'              => _x( 'Projects', 'Capitalized Plural Name', 'webaxones-content' ),
-		'singular_name'     => _x( 'Project', 'Capitalized Singular Name', 'webaxones-content' ),
-		'parent_item_colon' => __( 'Parent project: ', 'webaxones-content' ),
-		'all_items'         => __( 'All projects', 'webaxones-content' ),
-		'new_item'          => __( 'New project', 'webaxones-content' ),
-		'the_singular'      => __( 'The project', 'webaxones-content' ),
-		'the_plural'        => __( 'The projects', 'webaxones-content' ),
+		'group_label'            => __( 'Legal Informations', 'webaxones-content' ),
+		'company_name_label'     => __( 'Company name', 'webaxones-content' ),
+		'company_name_help'      => __( 'Full name of the company', 'webaxones-content' ),
+		'company_adr1_label'     => __( 'Company address', 'webaxones-content' ),
+		'company_adr1_help'      => __( 'Address #1 of the company', 'webaxones-content' ),
+		'company_add_addr_label' => __( 'Additional address', 'webaxones-content' ),
+		'company_add_addr_help'  => __( 'Additional address of the company', 'webaxones-content' ),
+		'opening_day_hour_label' => __( 'Opening day/hour', 'webaxones-content' ),
+		'opening_day_hour_help'  => __( 'Opening day/hour of the company', 'webaxones-content' ),
+		'freewifi_label'         => __( 'Free wifi?', 'webaxones-content' ),
+		'freewifi_help'          => __( 'Free wifi on site?', 'webaxones-content' ),
+		'swimmingpool_label'     => __( 'Swimming pool?', 'webaxones-content' ),
+		'swimmingpool_help'      => __( 'Swimming pool on site?', 'webaxones-content' ),
+		'the_photo_label'        => __( 'Swimming pool photo', 'webaxones-content' ),
 	],
 	'settings' => [
-		'slug'          => 'project',
-		'taxonomies'    => [],
-		'supports'      => [ 'title', 'thumbnail', 'editor', /*'excerpt', 'author', 'comments', 'revisions', 'page-attributes', 'post-formats', 'custom-fields', 'trackbacks'*/ ],
-		'menu_icon'     => 'dashicons-portfolio',
-		'menu_position' => 7,
-		'hierarchical'  => false,
-		'public'        => true,
-		'show_in_rest'  => true,
-		'has_archive'   => true,
+		'slug'      => 'wax-company-settings-legal',
+		'page_slug' => 'wax-company-settings',
+		'label'     => 'group_label',
+		'fields'    => [
+			[
+				'slug'   => 'wax_company_settings_company_name',
+				'type'   => 'text', /*'textarea', 'number', 'email', 'datetime-local', 'checkbox', 'toggle', 'media'*/
+				'labels' => [
+					'label' => 'company_name_label',
+					'help'  => 'company_name_help',
+				],
+			],
+			[
+				'slug'   => 'wax_company_settings_company_addr',
+				'type'   => 'text',
+				'labels' => [
+					'label' => 'company_adr1_label',
+					'help'  => 'company_adr1_help',
+				],
+			],
+			[
+				'slug'   => 'wax_company_settings_company_add_addr',
+				'type'   => 'textarea',
+				'labels' => [
+					'label' => 'company_add_addr_label',
+					'help'  => 'company_add_addr_help',
+				],
+			],
+			[
+				'slug'   => 'wax_company_settings_opening_day_hour',
+				'type'   => 'datetime-local',
+				'labels' => [
+					'label' => 'opening_day_hour_label',
+					'help'  => 'opening_day_hour_help',
+				],
+			],
+			[
+				'slug'   => 'wax_company_settings_freewifi',
+				'type'   => 'checkbox',
+				'labels' => [
+					'label' => 'freewifi_label',
+					'help'  => 'freewifi_help',
+				],
+			],
+			[
+				'slug'   => 'wax_company_settings_swimmingpool',
+				'type'   => 'toggle',
+				'labels' => [
+					'label' => 'swimmingpool_label',
+					'help'  => 'swimmingpool_help',
+				],
+			],
+			[
+				'slug'   => 'wax_company_settings_the_photo',
+				'type'   => 'image',
+				'labels' => [
+					'label' => 'the_photo_label',
+					'help'  => '',
+				],
+			],
+		],
+	],
+];
+
+/**
+ * Custom "Contact informations" settings group for company option page
+ */
+$declarations[] = [
+	'entity'   => 'Webaxones\Core\Option\SettingGroup',
+	'labels'   => [
+		'group_label'        => __( 'Contact Informations', 'webaxones-content' ),
+		'phone_number_label' => __( 'Phone number', 'webaxones-content' ),
+		'phone_number_help'  => __( 'Phone number of the company', 'webaxones-content' ),
+		'mail_label'         => __( 'E-mail address', 'webaxones-content' ),
+		'mail_help'          => __( 'E-mail address of the company', 'webaxones-content' ),
+	],
+	'settings' => [
+		'slug'      => 'wax-company-settings-contact',
+		'page_slug' => 'wax-company-settings',
+		'label'     => 'group_label',
+		'fields'    => [
+			[
+				'slug'   => 'wax_company_settings_phone_number',
+				'type'   => 'number',
+				'labels' => [
+					'label' => 'phone_number_label',
+					'help'  => 'phone_number_help',
+				],
+			],
+			[
+				'slug'   => 'wax_company_settings_mail',
+				'type'   => 'email',
+				'labels' => [
+					'label' => 'mail_label',
+					'help'  => 'mail_help',
+				],
+			],
+		],
 	],
 ];
 
