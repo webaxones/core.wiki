@@ -49,4 +49,7 @@ $declarations[] = [
 		'has_archive'   => true,
 	],
 ];
+
+Entities::process( $declarations );
+
 ```
