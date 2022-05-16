@@ -1,3 +1,5 @@
+# Location
+  
 This library requires creating a very simple plugin to use it.
   
 And there are 2 possibilities to use this composer library:
@@ -10,14 +12,14 @@ In the second case, it is possible to create 1 plugin per entity or per entity c
   
 It is thus possible to make 1 plugin for the CPTs, 1 plugin for the CTs, 1 plugin for the options pages, or 1 plugin for the CPTs and the CTs, 1 for the options…
   
-# Case 1: install it globally to the site
+## Case 1: install it globally to the site
   
 Simply add the library to the global composer with:
 ```bash
 composer require webaxones/core
 ```
   
-# Case 2: install it in the folder of a plugin
+## Case 2: install it in the folder of a plugin
   
 Initialize composer inside the plugin folder with `composer init` or create a `composer.json` file manually and add this inside:
 
@@ -42,3 +44,7 @@ Then add the library to it with this command inside the plugin folder:
 ```bash
 composer require webaxones/core
 ```
+
+# Create the plugin
+
+Choose the entity to be created and refer to the menu in the sidebar
