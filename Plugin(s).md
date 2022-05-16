@@ -70,6 +70,18 @@ Webaxones\Core\Library::init( 'webaxones-content' );
 
 ## The declaration array(s)
   
+```php
+[
+	'entity'   => 'Webaxones\Core\Classification\PostType',
+	'labels'   => [
+		...
+	],
+	'settings' => [
+		...
+	],
+];
+```
+  
 ## The start of the process
   
 ```php
