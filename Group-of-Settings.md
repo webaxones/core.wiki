@@ -169,7 +169,19 @@ Each field uses 3 keys:
 - `labels` with 2 sub-values:
     - `label`: label displayed above the field
     - `help`: help message displayed below the field (if the field must not have a help message, give it an empty string `''`)  
-  
+`text` and `textarea` fields accept an additional key called `args` which takes an array of the optional arguments that an HTML5 input type text and an HTML5 textarea can support.  
+Example for text field:  
+```bash
+'args'   => [
+	'maxLength'   => '8',
+	'minLength'   => '4',
+	'pattern'     => '[a-z]{4,8}',
+	'placeholder' => 'username',
+	'size'        => '10',
+	'required'    => 1,
+],
+```
+
 ## Setting field types  
   
 
