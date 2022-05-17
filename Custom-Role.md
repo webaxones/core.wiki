@@ -102,6 +102,7 @@ Entities::process( $declarations );
 
 ## Settings
   
+As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
 Roles can be added, updated or removed.  
 There is therefore an `action` key in `settings` which can have the following values: `add`, `remove`, `update`.  
 The addition (and update) is done by cloning an existing role and specifying which capabilities to remove from the new role.  
