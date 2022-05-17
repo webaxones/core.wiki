@@ -36,5 +36,6 @@ When an entity contains sub-elements, such as groups of settings, keys located i
 
 ## Settings
   
-The `Settings` part always starts with a `slug` key which identifies the entity.
+The `settings` part always starts with a `slug` key which identifies the entity.
   
+Most of the time, `settings` take the arguments requested by the native WordPress function on which the code is based.  
