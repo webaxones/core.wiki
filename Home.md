@@ -2,7 +2,7 @@
 
 Library allowing to easily process with an array:
 
-- Custom Post Type
+- [Custom Post Type](Custom-Post-Type)
 - Custom Taxonomy
 - ACF Option Page
 - Native Option Page
