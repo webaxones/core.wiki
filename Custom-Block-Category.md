@@ -56,5 +56,6 @@ Entities::process( $declarations );
 
 ## Settings
   
+As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
 Block Pattern Categories can be added or removed.  
 There is therefore an `action` key in `settings` which can have the following values: `add` or `remove`.  
