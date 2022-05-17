@@ -12,7 +12,6 @@ Library allowing to easily create with an array:
     - email
     - textarea
     - datetime-local
-    - email
     - checkbox
     - toggle
     - image
