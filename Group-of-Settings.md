@@ -181,7 +181,7 @@ checkbox
 toggle
 image
 
-| Field  | `type` key |
+| Field  | key for `type` |
 | ------------- | ------------- |
 | Text  | text  |
 | Nomber  | number  |
