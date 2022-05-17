@@ -56,5 +56,5 @@ Entities::process( $declarations );
 
 ## Settings
   
-Block Pattern Categories can be created, modified or deleted.  
-There is therefore an `action` key in `settings` which can have the following values: `add`, `remove`, `update`.  
+Block Pattern Categories can be added or removed.  
+There is therefore an `action` key in `settings` which can have the following values: `add` or `remove`.  
