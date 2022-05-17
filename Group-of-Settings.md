@@ -172,14 +172,6 @@ Each field uses 3 keys:
   
 ## Setting field types  
   
-text
-number
-email
-textarea
-datetime-local
-checkbox
-toggle
-image
 
 | Field  | Key for `type` |
 | ------------- | ------------- |
