@@ -34,7 +34,7 @@ $declarations[] = [
 	],
 	'settings' => [
 		'slug'                   => 'owner',
-		'action'                 => 'add',
+		'action'                 => 'add', /*'remove', 'update'*/
 		'role_to_clone_slug'     => 'administrator',
 		'capabilities_to_remove' => [
 			'manage_options',
@@ -98,4 +98,12 @@ $declarations[] = [
 
 Entities::process( $declarations );
 
-```
+```  
+
+## Settings
+  
+Roles can be created, modified or deleted.  
+There is therefore an `action` key in `settings` which can have the following values: `add`, `remove`, `update`.  
+The addition (and update) is done by cloning an existing role and specifying which capabilities to remove from the new role.  
+
+  
