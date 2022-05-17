@@ -34,7 +34,7 @@ $declarations[] = [
 	],
 	'settings' => [
 		'slug'   => 'webaxones_patterns',
-		'action' => 'add',
+		'action' => 'add', /* remove */
 	],
 ];
 
