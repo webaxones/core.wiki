@@ -29,7 +29,7 @@ $declarations[] = [
 	'entity'   => 'Webaxones\Core\Classification\Taxonomy',
 	'labels'   => [
 		'gender'            => 'f',
-		'name'       => _x( 'Project categories', 'Capitalized Plural Name', 'webaxones-content' ),
+		'name'              => _x( 'Project categories', 'Capitalized Plural Name', 'webaxones-content' ),
 		'singular_name'     => _x( 'Project category', 'Capitalized Singular Name', 'webaxones-content' ),
 		'parent_item_colon' => __( 'Parent project category: ', 'webaxones-content' ),
 		'all_items'         => __( 'All project categories', 'webaxones-content' ),
@@ -48,4 +48,15 @@ $declarations[] = [
 ];
 
 Entities::process( $declarations );
-```
+```  
+
+## Labels
+  
+Taxonomy entity has a `gender` key in the labels. The value is `m` (for masculine) by default.  
+All the labels can be translated from the 8 values presented in `labels` above.
+
+## Settings
+  
+As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
+All arguments accepted by the [register_taxonomy](https://developer.wordpress.org/reference/functions/register_taxonomy/#parameters) function can be added in `settings`.
+  
