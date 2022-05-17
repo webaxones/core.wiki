@@ -102,7 +102,7 @@ Entities::process( $declarations );
 
 ## Settings
   
-Roles can be created, modified or deleted.  
+Roles can be added, updated or removed.  
 There is therefore an `action` key in `settings` which can have the following values: `add`, `remove`, `update`.  
 The addition (and update) is done by cloning an existing role and specifying which capabilities to remove from the new role.  
 Roles being saved in the database, a check of their existence is made when adding, updating and deleting.  
