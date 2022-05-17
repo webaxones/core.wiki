@@ -1,6 +1,6 @@
 # Webaxones Core
 
-Library allowing to easily create with an array:
+Library allowing to easily process with an array:
 
 - Custom Post Type
 - Custom Taxonomy
