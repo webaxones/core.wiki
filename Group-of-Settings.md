@@ -176,7 +176,7 @@ Each field uses 3 keys:
 | Field  | Key for `type` |
 | ------------- | ------------- |
 | Text  | text  |
-| Nomber  | number  |
+| Number  | number  |
 | Email  | email  |
 | Textarea  | textarea  |
 | DateTime  | datetime-local  |
