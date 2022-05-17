@@ -43,4 +43,12 @@ $declarations[] = [
 
 Entities::process( $declarations );
 
-```
+```  
+
+## Settings
+  
+As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
+`settings` are based on the arguments of the [acf_add_options_page](https://www.advancedcustomfields.com/resources/options-page/] function, to which is added the `location` key which allows to define the place where the menu will be displayed.  
+If `location` key equals `custom`, the menu will be placed as a submenu of the menu defined by `parent_slug` key.  
+All other values correspond to the native WordPress menus.  
+
