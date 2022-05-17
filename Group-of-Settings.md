@@ -169,3 +169,26 @@ Each field uses 3 keys:
 - `labels` with 2 sub-values:
     - `label`: label displayed above the field
     - `help`: help message displayed below the field (if the field must not have a help message, give it an empty string `''`)  
+  
+## Setting field types  
+  
+text
+number
+email
+textarea
+datetime-local
+checkbox
+toggle
+image
+
+| Field  | `type` key |
+| ------------- | ------------- |
+| Text  | text  |
+| Nomber  | number  |
+| Email  | email  |
+| Textarea  | textarea  |
+| DateTime  | datetime-local  |
+| Checkbox  | checkbox  |
+| Toggle  | toggle  |
+| Image  | image  |
+  
