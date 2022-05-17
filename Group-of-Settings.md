@@ -155,10 +155,15 @@ Several groups of settings can be declared for the same options page: they will 
 ## Settings
   
 As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
+  
 The `page_slug` key must be the slug defined in the [native option page](Native-Option-Page) declaration.  
+  
 The `label` key must not be modified since it contains the link to the label of the group, label which will appear in the tab item.  
+  
 The `fields` key contains an array of fields to create.  
+  
 Each field uses 3 keys:  
+  
 - `slug` to identify the field (must be unique)
 - `type` to identify the type of field to display : must exactly match one of the values in the table below.
 - `labels` with 2 sub-values:
