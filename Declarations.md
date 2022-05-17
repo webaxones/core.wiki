@@ -33,3 +33,8 @@ The array is an associative array with 3 main keys: `entity`, `labels`, and `set
 The `labels` key contains all the labels of the entity so that they are internationalizable. For the Custom Post Types and Custom Taxonomy entities, the labels have a `gender` parameter which by default is `m` (masculine) and allows messages to be personalized.
   
 When an entity contains sub-elements, such as groups of settings, keys located in `settings` make it possible to make the link with the labels.
+
+## Settings
+  
+The `Settings` part always starts with a `slug` key which identifies the entity.
+  
