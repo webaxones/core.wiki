@@ -38,4 +38,8 @@ $declarations[] = [
 
 Entities::process( $declarations );
 
-```
+```  
+
+## Settings
+  
+As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
