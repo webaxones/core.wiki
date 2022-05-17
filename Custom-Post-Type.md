@@ -61,5 +61,6 @@ All the labels can be translated from the 7 values presented in `labels` above.
 
 ## Settings
   
+As for all entities, settings starts with the slug key which identifies the entity and must be unique.  
 All arguments accepted by the [register_post_type](https://developer.wordpress.org/reference/functions/register_post_type/#parameters) function can be added in `settings`.
   
