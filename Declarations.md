@@ -40,3 +40,4 @@ The `settings` part always starts with a `slug` key which identifies the entity.
   
 Most of the time, `settings` take the arguments requested by the native WordPress function on which the code is based.  
 When this is not the case or when elements have been added, refer to the page dedicated to the entity via the menu in the sidebar of the wiki.  
+When a custom key is optional, it must still be declared but with an empty value.  
