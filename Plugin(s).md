@@ -45,12 +45,6 @@ Then add the library to it with this command inside the plugin folder:
 composer require webaxones/core
 ```
 
-Don't forget to generate autoload files with this command:
-
-```bash
-composer dump-autoload
-```
-
 # Create the plugin
 
 Choose the entity to be created, refer to the menu in the Wiki sidebar and add desired content declarations to the main file of the plugin.
