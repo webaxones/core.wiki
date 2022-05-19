@@ -24,6 +24,7 @@ Webaxones\Core\Library::init( 'webaxones-content' );
 
 /**
  * Custom "Legal informations" settings group for company option page
+ * attention, a declaration for a native option page must exist before these settings declarations
  */
 $declarations[] = [
 	'entity'   => 'Webaxones\Core\Option\SettingGroup',
