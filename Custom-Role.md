@@ -1,6 +1,5 @@
-# Custom Role
 
-(adding, removing, updating)
+(adding, removing, updating custom roles)
 
 
 Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
