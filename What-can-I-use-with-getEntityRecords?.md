@@ -2,7 +2,7 @@ The `selectData` field type of this library uses `getEntityRecords` that require
   
 And the selectData field of this library requires a third one: `value` (value to display in the select component).  
   
-List of kinds can be found [here](https://github.com/WordPress/gutenberg/blob/trunk/packages/core-data/src/entities.ts) or summarized below  
+List of kinds can be found [here](https://github.com/WordPress/gutenberg/blob/trunk/packages/core-data/src/entities.ts) or summarized below.  
   
 and we can therefore understand that the kinds/Entities available are:  
 
