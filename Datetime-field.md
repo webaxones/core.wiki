@@ -40,12 +40,10 @@ Example:
 		'help'  => 'opening_day_hour_help',
 	],
 	'args'   => [
-		'maxLength'   => '8',
-		'minLength'   => '4',
-		'pattern'     => '[a-z]{4,8}',
-		'placeholder' => 'username',
-		'size'        => '10',
-		'required'    => true,
+		'value'       => '2024-06-12T19:30',
+		'min'         => '2024-06-07T00:00',
+		'max'         => '2024-06-14T00:00',
+		'className'   => 'my-custom-class-name',
 	],
 ],
 ```
