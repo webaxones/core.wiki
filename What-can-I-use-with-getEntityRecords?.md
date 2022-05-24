@@ -10,7 +10,7 @@ and we can therefore understand that the kinds/Entities available are:
 
 | Kind  | Entity |
 | ------------- | ------------- |
-| postType  | 'post  |
+| postType  | post  |
 | postType  | page  |
 | postType  | wp_template  |
 | postType  | wp_template_part  |
