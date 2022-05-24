@@ -37,7 +37,8 @@ And the most important part:
   
   
 Since the component is based on `getEntityRecords` which itself is based on the REST API, the values to fill in data can be found in the REST API documentation.  
-Here is a page to facilitate this work.  
+  
+See this page to facilitate this work.  
     
 
 Another very interesting argument can be added to `data`: `query`  
