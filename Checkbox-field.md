@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/17084006/170047595-d9ebed11-0c3c-4198-80f1-96ec32590481.png)
+![image](https://user-images.githubusercontent.com/17084006/170070141-711cf9db-7732-44e6-ac28-f4318d2727eb.png)
 
 
 Checkbox field only requests the following informations:  
