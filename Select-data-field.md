@@ -24,3 +24,13 @@ This field is based on the [getEntityRecords](https://developer.wordpress.org/bl
 	],
 ],
 ```
+  
+`is_multiple` parameter defines whether it is possible to select 1 or more elements.  
+'is_clearable' parameter defines whether it is possible to clear the selection.  
+And the most important part:  
+    
+`data` define 3 arguments:  
+* `kind` which defines the type of entity
+* `name` which defines the name of the entity
+* `value` which defines the value that we want to display in the select component
+ 
