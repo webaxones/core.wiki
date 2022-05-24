@@ -7,7 +7,7 @@ Library allowing to easily process with an array:
 - [ACF Option Page](ACF-Option-Page)
 - [Native Option Page](Native-Option-Page)
 - [Group of Settings](Group-of-Settings) attached to a native option page:
-    - text
+    - [text](Text-field)
     - number
     - email
     - textarea
