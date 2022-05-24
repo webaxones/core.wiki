@@ -1,5 +1,3 @@
-# ACF Option Page
-
 
 Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
 
