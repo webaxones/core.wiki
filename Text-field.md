@@ -1,6 +1,6 @@
 # Text field
 
-![image](https://user-images.githubusercontent.com/17084006/170029982-7bffdef1-e8e2-4173-acc6-434a5d7463a2.png)
+![image](https://user-images.githubusercontent.com/17084006/170030243-6eb7d5dc-ce33-487f-86e4-4dec60b38b66.png)
 
 
 By default, text field only requests the following informations:  
