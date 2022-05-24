@@ -12,6 +12,7 @@
 - [Native Option Page](Native-Option-Page)
 - [Group of Settings](Group-of-Settings)
     - [Text field](Text-field)
+    - [Number field](Number-field)
 - [Custom Role](Custom-Role)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category)
