@@ -49,7 +49,8 @@ Example:
 	],
 ],
 ```
-  
+    
+    
 This control displays a date selector on click.  
   
 ![image](https://user-images.githubusercontent.com/17084006/170046663-f028e4ad-c93f-42fd-a60d-5f557cb76950.png)
