@@ -8,7 +8,7 @@ Library allowing to easily process with an array:
 - [Native Option Page](Native-Option-Page)
 - [Group of Settings](Group-of-Settings) attached to a native option page:
     - [text](Text-field)
-    - number
+    - [number](Number-field)
     - email
     - textarea
     - datetime-local
