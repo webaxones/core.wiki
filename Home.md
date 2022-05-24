@@ -7,16 +7,16 @@ Library allowing to easily process with an array:
 - [ACF Option Page](ACF-Option-Page)
 - [Native Option Page](Native-Option-Page)
 - [Group of Settings](Group-of-Settings) attached to a native option page:
-    - [text](Text-field)
-    - [number](Number-field)
-    - email
-    - textarea
-    - datetime-local
-    - checkbox
-    - toggle
-    - image
-    - selectData
-    - selectDataScroll
+    - [Text field](Text-field)
+    - [Number field](Number-field)
+    - [Email field](Email-field)
+    - [Textarea field](Textarea-field)
+    - [Datetime field](Datetime-field)
+    - [Checkbox field](Checkbox-field)
+    - [Toggle field](Toggle-field)
+    - [Image field](Image-field)
+    - [Select Data field](Select-data-field)
+    - [Select Data Scroll field](Select-data-field-with-scroll-pagination)
 - [Custom Role](Custom-Role) (add, update and remove)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category) (add, remove)
