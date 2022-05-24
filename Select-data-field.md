@@ -30,8 +30,9 @@ This field is based on the [getEntityRecords](https://developer.wordpress.org/bl
     
 And the most important part:  
     
-`data` define 3 arguments:  
+`data` defines 3 arguments:  
 * `kind` which defines the type of entity
 * `name` which defines the name of the entity
-* `value` which defines the value that we want to display in the select component
- 
+* `value` which defines the value that we want to display in the select component  
+    
+Since the component is based on `getEntityRecords` which itself is based on the REST API, the values to fill in data can be found in the REST API documentation.  
