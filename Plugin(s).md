@@ -4,13 +4,13 @@ This library requires creating a very simple plugin to use it.
   
 And there are 2 possibilities to use this composer library:
 1. install it globally to the site
-2. install it in the folder of a plugin
+2. install it in the folder of a plugin… but globally is better
   
-In the first case, only the plugin will have access to the library, which means that all the declarations will have to be made in one and the same plugin.
-  
-In the second case, it is possible to create 1 plugin per entity or per entity category and all the plugins will have access to the library since it will be loaded globally. This solution is recommended since it will be possible to deactivate one feature and not the others.
+In the first case, it is possible to create 1 plugin per entity or per entity category and all the plugins will have access to the library since it will be loaded globally. This solution is recommended since it will be possible to deactivate one feature and not the others.
   
 It is thus possible to make 1 plugin for the CPTs, 1 plugin for the CTs, 1 plugin for the options pages, or 1 plugin for the CPTs and the CTs, 1 for the options…
+
+In the second case, only the plugin will have access to the library, which means that all the declarations will have to be made in one and the same plugin.
   
 ## Case 1: install it globally to the site
   
