@@ -197,4 +197,7 @@ Example for text field:
 | Checkbox  | checkbox  |
 | Toggle  | toggle  |
 | Image  | image  |
+| Select Data  | selectData  |
+| Select Data with scroll pagination  | selectDataScroll  |
+
   
