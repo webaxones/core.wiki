@@ -180,7 +180,7 @@ Example for text field:
 	'pattern'     => '[a-z]{4,8}',
 	'placeholder' => 'username',
 	'size'        => '10',
-	'required'    => 1,
+	'required'    => true,
 ],
 ```
 
