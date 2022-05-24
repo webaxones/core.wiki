@@ -40,6 +40,8 @@ and we can therefore understand that the kinds/Entities available are:
 | root  | plugin  | -  | `const plugins = wp.data.select('core').getEntityRecords('postType', 'plugin')`  |
 | root  | theme  | -  | `const themes = wp.data.select('core').getEntityRecords('postType', 'theme')`  |
 
-To see the other values, I find it easier to use getEntityRecords command in the console and then look at the preview of the fetch request result in the inspector.
+To see the other values, I find it easier to use getEntityRecords command in the console and then look at the preview of the fetch request result in the inspector.  
+  
+The Label column is left blank when the available data is too complex to prefer one, or when I had no data to work with.
 
   
