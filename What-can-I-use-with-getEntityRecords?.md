@@ -11,7 +11,7 @@ and we can therefore understand that the kinds/Entities available are:
 `const entitiesConfig = wp.data.select( 'core' ).getEntitiesConfig('postType')`
 
 
-| Kind  | Entity | Value (label) |  Other available values with a command line |
+| Kind  | Entity | Value (label) |  Other values available with a command line |
 | ------------- | ------------- | ------------- | ------------- |
 | postType  | post  | title.rendered  | `const posts = wp.data.select('core').getEntityRecords('postType', 'post')`  |
 | postType  | page  | title.rendered  | `const pages = wp.data.select('core').getEntityRecords('postType', 'page')`  |
