@@ -7,11 +7,17 @@ List of kinds can be found [here](https://github.com/WordPress/gutenberg/blob/tr
   
 and we can therefore understand that the kinds/Entities available are:  
 
+A little console command to find the entities for a kind: (replace postType with the wanted kind)
+`const kindEntities = wp.data.select( 'core' ).getEntitiesConfig('postType')`
+
 
 | Kind  | Entity |
 | ------------- | ------------- |
 | postType  | post  |
 | postType  | page  |
+| postType  | media  |
+| postType  | menu-items  |
+| postType  | blocks  |
 | postType  | wp_template  |
 | postType  | wp_template_part  |
 | taxonomy  | wp_template_part  |
