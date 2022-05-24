@@ -27,7 +27,7 @@ $declarations[] = [
 		],
 ```
   
-But it is also possible to format the text field with an additional key called `args` which takes an array of the optional arguments that an [HTML 5 input type text](https://developer.mozilla.org/fr/docs/Web/HTML/Element/Input/text#attributs_suppl%C3%A9mentaires) can support.  
+But it is also possible to format the text field with an additional key called `args` which takes an array of the optional arguments that an [HTML 5 input type text](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text#additional_attributes) can support.  
   
 Example:  
   
