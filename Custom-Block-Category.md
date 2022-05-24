@@ -1,6 +1,5 @@
-# Custom Block Category
 
-(adding, removing)
+(adding, removing custom block categories)
 
 
 Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
