@@ -16,7 +16,6 @@ Library allowing to easily process with an array:
     - [Toggle field](Toggle-field)
     - [Image field](Image-field)
     - [Select Data field](Select-data-field)
-    - [Select Data Scroll field](Select-data-field-with-scroll-pagination)
 - [Custom Role](Custom-Role) (add, update and remove)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category) (add, remove)
