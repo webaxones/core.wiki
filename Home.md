@@ -15,6 +15,8 @@ Library allowing to easily process with an array:
     - checkbox
     - toggle
     - image
+    - selectData
+    - selectDataScroll
 - [Custom Role](Custom-Role) (add, update and remove)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category) (add, remove)
