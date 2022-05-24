@@ -44,7 +44,7 @@ Example:
 		'step'        => '1',
 		'min'         => '0',
 		'max'         => '100',
-		'required'    => '1',
+		'required'    => true,
 	],
 ],
 ```
