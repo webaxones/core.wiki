@@ -34,5 +34,6 @@ And the most important part:
 * `kind` which defines the type of entity
 * `name` which defines the name of the entity
 * `value` which defines the value that we want to display in the select component  
-    
+  
+  
 Since the component is based on `getEntityRecords` which itself is based on the REST API, the values to fill in data can be found in the REST API documentation.  
