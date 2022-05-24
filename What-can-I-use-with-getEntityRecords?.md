@@ -1,6 +1,6 @@
 The `selectData` field type of this library uses `getEntityRecords` that requires 2 arguments: `kind` and `entity`.  
   
-And the selectData field of this library requires a third one: `value` (to display).  
+And the selectData field of this library requires a third one: `value` (value to display in the select component).  
   
 List of kinds can be found [here](https://github.com/WordPress/gutenberg/blob/trunk/packages/core-data/src/entities.ts) or summarized below  
   
