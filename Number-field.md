@@ -33,11 +33,11 @@ Example:
   
 ```bash
 [
-	'slug'   => 'company_name',
-	'type'   => 'text',
+	'slug'   => 'nb_max_photos',
+	'type'   => 'number',
 	'labels' => [
-		'label' => 'company_name_label',
-		'help'  => 'company_name_help',
+		'label' => 'nb_max_photos_label',
+		'help'  => 'nb_max_photos_help',
 	],
 	'args'   => [
 		'value'       => '0',
