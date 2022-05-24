@@ -15,15 +15,15 @@ A little console command to find the entities for a kind: (replace postType with
 | ------------- | ------------- |
 | postType  | post  |
 | postType  | page  |
-| postType  | media  |
-| postType  | menu-items  |
-| postType  | blocks  |
+| postType  | attachment  |
+| postType  | nav_menu_item  |
+| postType  | wp_block  |
 | postType  | wp_template  |
 | postType  | wp_template_part  |
-| taxonomy  | wp_template_part  |
-| postType  | wp_template_part  |
-| postType  | wp_template_part  |
-| postType  | wp_template_part  |
+| postType  | wp_navigation  |
+| taxonomy  | category  |
+| taxonomy  | post_tag  |
+| taxonomy  | nav_menu  |
 | root  | media|
 | root  | site  |
 | root  | postType  |
