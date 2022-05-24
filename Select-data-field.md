@@ -26,7 +26,8 @@ This field is based on the [getEntityRecords](https://developer.wordpress.org/bl
 ```
   
 `is_multiple` parameter defines whether it is possible to select 1 or more elements.  
-'is_clearable' parameter defines whether it is possible to clear the selection.  
+`is_clearable` parameter defines whether it is possible to clear the selection.  
+    
 And the most important part:  
     
 `data` define 3 arguments:  
