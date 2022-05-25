@@ -47,7 +47,7 @@ The Label column is left blank when the available data is too complex to prefer 
   
 Don't forget that `getEntityRecords` accepts an `EntityQuery` argument, which allows to query everything:  
   
-Example stolen here and there:
+Example stolen on [Misha Rudrastyh](https://rudrastyh.com/gutenberg/get-posts-in-dynamic-select-control.html) blog:
 
 ```js
 const query = { 
@@ -64,5 +64,5 @@ const query = {
 
 const posts = select( 'core' ).getEntityRecords( 'postType', 'post', query );
 ```
-[Misha Rudrastyh](https://rudrastyh.com/gutenberg/get-posts-in-dynamic-select-control.html)
+
   
