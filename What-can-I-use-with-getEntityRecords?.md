@@ -45,3 +45,24 @@ To see the other values, I find it easier to use getEntityRecords command in the
 The Label column is left blank when the available data is too complex to prefer one, or when I had no data to work with.
 
   
+Don't forget that `getEntityRecords` accepts an `EntityQuery` argument, which allows to query everything:  
+  
+Example stolen here and there:
+
+```js
+const query = { 
+	per_page : 10, // set -1 to display ALL
+	exclude : 50, // or pass multiple values in an array, e.g. [ 1, 9098 ]
+	parent_exclude : 43, // or [ 43, 44, 98 ]
+	orderby : 'date',
+	order : 'asc',
+	status : 'publish', // or [ 'publish', 'draft', 'future' ]
+	categories : [ 5, 10, 15 ], // category ID or IDs
+	tags : 4, // tag ID, you can pass multiple too [ 4, 7 ]
+	search : 'search query',
+}
+
+const posts = select( 'core' ).getEntityRecords( 'postType', 'post', query );
+```
+[Misha Rudrastyh](https://rudrastyh.com/gutenberg/get-posts-in-dynamic-select-control.html)
+  
