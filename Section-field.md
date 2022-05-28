@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/17084006/170826647-489451c5-3dad-4bc4-8bc3-4646c38f9815.png)
 
 
-The group field is simply used to group other fields.  
+The section field is simply used to group other fields.  
 The component used to group fields is the [Panel component](https://developer.wordpress.org/block-editor/reference-guides/components/panel/)  
 
 The declaration of this field is quite simple:  
