@@ -201,6 +201,7 @@ Example for text field:
 | Toggle  | toggle  |
 | Image  | image  |
 | Select Data  | selectData  |
-| Select Data with scroll pagination  | selectDataScroll  |
+| Section grouping fields  | section  |
+| Select Data with scroll pagination (Limited to 3 scrolls)  | selectDataScroll  |
 
   
