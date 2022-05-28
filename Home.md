@@ -15,6 +15,7 @@ Library allowing to easily process with an array:
     - [Checkbox field](Checkbox-field)
     - [Toggle field](Toggle-field)
     - [Image field](Image-field)
+    - [Fields section](Section-field)
     - [Select Data field](Select-data-field)
 - [Custom Role](Custom-Role) (add, update and remove)
 - [Custom Block Category](Custom-Block-Category)
