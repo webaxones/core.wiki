@@ -1,3 +1,11 @@
+  
+This entity is used to create content for custom native options pages. A [native option page](Native-Option-Page) (or several) must therefore first have been created to attach the group(s) of setting fields that will be created.  
+Fields are react components.  
+Several groups of settings can be declared for the same options page: they will be displayed on the page in tabs, each group representing a tab.  
+The component used to display groups of settings is the [TabPanel component](https://developer.wordpress.org/block-editor/reference-guides/components/tab-panel/).
+    
+![image](https://user-images.githubusercontent.com/17084006/170458498-f29f4b71-0d6e-4f7f-a74c-4052bae7c7ec.png)
+    
 
 Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
 
@@ -147,13 +155,7 @@ $declarations[] = [
 Entities::process( $declarations );
 
 ```  
-  
-This entity is used to create content for custom native options pages. A [native option page](Native-Option-Page) (or several) must therefore first have been created to attach the group(s) of setting fields that will be created.  
-Several groups of settings can be declared for the same options page: they will be displayed on the page in tabs, each group representing a tab.   
-    
-![image](https://user-images.githubusercontent.com/17084006/170458498-f29f4b71-0d6e-4f7f-a74c-4052bae7c7ec.png)
-    
-  
+ 
 ## Settings
   
 As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
