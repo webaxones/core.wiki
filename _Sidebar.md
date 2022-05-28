@@ -19,6 +19,7 @@
     - [Checkbox field](Checkbox-field)
     - [Toggle field](Toggle-field)
     - [Image field](Image-field)
+    - [Fields section](Section-field)
     - [Select Data field](Select-data-field)
         - [What can I use with getEntityRecords?](What-can-I-use-with-getEntityRecords%3F)
 - [Custom Role](Custom-Role)
