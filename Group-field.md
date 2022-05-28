@@ -3,7 +3,9 @@
 
 
 The group field is simply used to group other fields.  
-So his declaration is quite simple::  
+The component used to group fields is the [Panel component](https://developer.wordpress.org/block-editor/reference-guides/components/panel/)  
+
+The declaration of this field is quite simple:  
   
 ```bash
 [
