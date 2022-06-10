@@ -21,4 +21,5 @@ Library allowing to easily process with an array:
 - [Custom Role](Custom-Role) (add, update and remove)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category) (add, remove)
-  
+- [Coffee](Coffee) (Espresso, Ristretto, Lungo…)
+ 
