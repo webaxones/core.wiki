@@ -203,5 +203,5 @@ Example for text field:
 | Select Data  | selectData  |
 | Section grouping fields  | section  |
 | Select Data with scroll pagination (Limited to 3 scrolls)  | selectDataScroll  |
-
-  
+| Section of fields  | section  |
+| Repeater  | repeater  |  
