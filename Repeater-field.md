@@ -1,5 +1,4 @@
-![image](https://user-images.githubusercontent.com/17084006/172400884-b952fd50-ed55-4459-8fc7-f89ace25bf0f.png)
-
+![repeater](https://user-images.githubusercontent.com/17084006/182914033-cd96d409-0ea2-4c86-8f35-56f691cdbcab.png)
 
 The repeater field is simply used to repeat a field or a group of fields.  
 
