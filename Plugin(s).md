@@ -67,6 +67,9 @@ use Webaxones\Core\Entities\Entities;
 Webaxones\Core\Library::init( 'webaxones-content' );
 
 ```
+  
+The slug to use in the `init` method must be the `text-domain` of the plugin declaring the entity.  
+And the .po .mo files should then be in the official `/languages/` folder.
 
 ## The declaration array(s)
   
