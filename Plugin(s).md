@@ -73,6 +73,7 @@ Webaxones\Core\Library::init( 'webaxones-content' );
   
 The slug to use in the Library `init` method must be the `text-domain` of the plugin declaring the entity.  
 And the .po .mo files should then be in the official `/languages/plugins/` folder.
+  
 
 ## The declaration array(s)
   
