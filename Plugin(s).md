@@ -59,7 +59,7 @@ if ( is_readable( __DIR__ . '/vendor/autoload.php' ) ) {
 }
 ```
   
-## An initialization statement
+## An initialization statement with your plugin slug as parameter
   
 ```php
 use Webaxones\Core\Entities\Entities;
