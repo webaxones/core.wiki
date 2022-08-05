@@ -45,6 +45,12 @@ $declarations[] = [
 		'public'        => true,
 		'show_in_rest'  => true,
 		'has_archive'   => true,
+		'rewrite'       => [
+			'slug'       => 'business-project',
+			'with_front' => true,
+			'pages'      => true,
+			'feeds'      => true,
+		],
 	],
 ];
 
