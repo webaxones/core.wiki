@@ -59,7 +59,7 @@ if ( is_readable( __DIR__ . '/vendor/autoload.php' ) ) {
 }
 ```
   
-## An initialization statement with your plugin slug as parameter
+## An initialization statement with your plugin text-domain as parameter
   
 ```php
 use Webaxones\Core\Entities\Entities;
@@ -68,8 +68,11 @@ Webaxones\Core\Library::init( 'webaxones-content' );
 
 ```
   
-The slug to use in the `init` method must be the `text-domain` of the plugin declaring the entity.  
-And the .po .mo files should then be in the official `/languages/` folder.
+  
+## Localize your entities
+  
+The slug to use in the Library `init` method must be the `text-domain` of the plugin declaring the entity.  
+And the .po .mo files should then be in the official `/languages/plugins/` folder.
 
 ## The declaration array(s)
   
