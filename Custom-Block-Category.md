@@ -9,7 +9,7 @@ Once the [the plugin is created](Plugin(s)), the declaration(s) can be added:
 /**
  * Plugin Name:       Example Custom Block Category
  * Author:            My Name
- * Text Domain:       wax-custom-content
+ * Text Domain:       webaxones-content
  * Domain Path:       /languages
  */
 defined( 'ABSPATH' ) || exit;
