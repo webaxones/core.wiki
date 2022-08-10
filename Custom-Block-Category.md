@@ -24,24 +24,24 @@ use Webaxones\Core\Entities\Entities;
 Webaxones\Core\Library::init( 'webaxones-content' );
 
 /**
- * Add custom block pattern category: Webaxones Patterns
+ * Add custom block category: Webaxones blocks
  */
 $declarations[] = [
-	'entity'   => 'Webaxones\Core\Editor\Categories\BlockPatternCategory',
+	'entity'   => 'Webaxones\Core\Editor\Categories\BlockCategory',
 	'labels'   => [
-		'label' => _x( 'Webaxones Patterns', 'Custom block pattern name', 'webaxones-content' ),
+		'label' => _x( 'Webaxones Block category', 'Custom block category name', 'webaxones-content' ),
 	],
 	'settings' => [
-		'slug'   => 'webaxones_patterns',
+		'slug'   => 'webaxones_blocks',
 		'action' => 'add', /* remove */
 	],
 ];
 
 /**
- * Remove custom block pattern category: test
+ * Remove custom block category: test
  */
 $declarations[] = [
-	'entity'   => 'Webaxones\Core\Editor\Categories\BlockPatternCategory',
+	'entity'   => 'Webaxones\Core\Editor\Categories\BlockCategory',
 	'labels'   => [],
 	'settings' => [
 		'slug'   => 'test',
@@ -56,5 +56,5 @@ Entities::process( $declarations );
 ## Settings
   
 As for all entities, `settings` starts with the `slug` key which identifies the entity and must be unique.  
-Block Pattern Categories can be added or removed.  
+Block Categories can be added or removed.  
 There is therefore an `action` key in `settings` which can have the following values: `add` or `remove`.  
