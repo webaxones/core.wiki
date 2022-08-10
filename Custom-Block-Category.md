@@ -33,7 +33,6 @@ $declarations[] = [
 	],
 	'settings' => [
 		'slug'   => 'webaxones_blocks',
-		'icon' => 'dashicons-admin-generic', /* Slug of a WordPress Dashicon or custom SVG */
 		'action' => 'add', /* remove */
 	],
 ];
@@ -46,7 +45,6 @@ $declarations[] = [
 	'labels'   => [],
 	'settings' => [
 		'slug'   => 'test',
-		'icon' => 'dashicons-admin-generic', /* Slug of a WordPress Dashicon or custom SVG */
 		'action' => 'remove',
 	],
 ];
