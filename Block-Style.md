@@ -61,3 +61,24 @@ $declarations[] = [
   
 All arguments accepted by the [register_block_style](https://developer.wordpress.org/reference/functions/register_block_style/#parameters) function OR by the [unregister_block_style](https://developer.wordpress.org/reference/functions/unregister_block_style/#parameters) function can be added in `settings`.
   
+It is possible to specify the handle of an external css file instead of inline style.  
+In this case, it will also be necessary to enter a custom key containing the URI of this file.  
+  
+Example:  
+  
+```php
+declarations[] = [
+	'entity'   => 'Webaxones\Core\Editor\Styles\BlockStyle',
+	'labels'   => [
+		'label' => __( 'underline', 'wax-custom-content' ),
+	],
+	'settings' => [
+		'slug'         => 'core/heading',
+		'action'       => 'add',
+		'name'         => 'underline',
+		'label'        => 'label',
+		'style_handle' => 'custom-block-styles',
+		'style_uri'    => get_template_directory_uri() . '/custom-style.css',
+	],
+];  
+```
