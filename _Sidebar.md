@@ -4,6 +4,7 @@
 
 - [Create the plugin(s)](Plugin(s))
 - [Declarations](Declarations)
+- [Library Directory Structure](Library-Directory-Structure)
 
 **Entities**
 - [Custom Post Type](Custom-Post-Type)
