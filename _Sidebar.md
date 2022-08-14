@@ -27,4 +27,6 @@
 - [Custom Role](Custom-Role)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category)
+- [Custom Block Style](Block-Style)
+
 
