@@ -62,7 +62,7 @@ $declarations[] = [
 All arguments accepted by the [register_block_style](https://developer.wordpress.org/reference/functions/register_block_style/#parameters) function OR by the [unregister_block_style](https://developer.wordpress.org/reference/functions/unregister_block_style/#parameters) function can be added in `settings`.
   
 It is possible to specify the handle of an external css file instead of inline style.  
-In this case, it will also be necessary to enter a custom key containing the URI of this file.  
+In this case, it will also be necessary to enter a custom key named `style_uri` containing the URI of this file.  
   
 Example:  
   
