@@ -2,7 +2,7 @@
   
 ## Admin  
   
-The `Admin` folder contains the classes needed to load assets.  
+The `[Admin](https://github.com/webaxones/core/tree/master/src/Admin)` folder contains the classes needed to load assets.  
   
 ## assets  
   
