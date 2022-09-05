@@ -21,16 +21,15 @@ use Webaxones\Core\Entities\Entities;
 Webaxones\Core\Library::init( 'webaxones-content' );
 
 /**
- * Add custom block category: Custom category
+ * Add custom block pattern category: Custom pattern category
  */
 $declarations[] = [
-	'entity'   => 'Webaxones\Core\Editor\Categories\BlockCategory',
+	'entity'   => 'Webaxones\Core\Editor\Categories\BlockPatternCategory',
 	'labels'   => [
-		'title' => _x( 'Custom category', 'Custom block category name', 'webaxones-content' ),
+		'title' => _x( 'My custom block pattern category', 'Custom block pattern category name', 'webaxones-content' ),
 	],
 	'settings' => [
-		'slug' => 'webaxones_custom_category',
-		'icon' => 'dashicons-admin-generic', /* Slug of a WordPress Dashicon or custom SVG */
+		'slug' => 'webaxones_custom_pattern_category',
 	],
 ];
 
