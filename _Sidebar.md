@@ -6,8 +6,8 @@
 - [Declarations](Declarations)
 - [Library Directory Structure](Library-Directory-Structure)
 
-**Entities**
-Custom…
+**Entities**  
+Custom…  
 - [Custom Post Type](Custom-Post-Type)
 - [Custom Taxonomy](Custom-Taxonomy)
 - [ACF Option Page](ACF-Option-Page)
