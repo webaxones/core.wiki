@@ -25,6 +25,7 @@
     - [Select Data field](Select-data-field)
         - [What can I use with getEntityRecords?](What-can-I-use-with-getEntityRecords%3F)
 - [Custom Role](Custom-Role)
+- [Custom Capability](Custom-Capability)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category)
 - [Custom Block Style](Block-Style)
