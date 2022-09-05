@@ -19,6 +19,7 @@ Library allowing to easily process with an array:
     - [Repeater field](Repeater-field)
     - [Select Data field](Select-data-field)
 - [Custom Role](Custom-Role) (add, update and remove)
+- [Custom Capability](Custom-Capability) (add, remove)
 - [Custom Block Category](Custom-Block-Category)
 - [Custom Block Pattern Category](Custom-Block-Pattern-Category) (add, remove)
 - [Coffee](Coffee) (Espresso, Ristretto, Lungo…)
